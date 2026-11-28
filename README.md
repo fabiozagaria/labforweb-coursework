@@ -1,5 +1,11 @@
 # LabForWeb Coursework
 
+## English overview
+
+Web development coursework in Italian. The exercises progress from responsive HTML and CSS through JavaScript, TypeScript, and Angular routing, forms, and Signals.
+
+[Browse the coursework](#contenuti-principali)
+
 Archivio degli esercizi e dei progetti sviluppati durante il corso Full Stack Web LabForWeb / Nerd Academy, completato il 7 agosto 2026 dopo 650 ore di formazione.
 
 ## Obiettivo del repository
